@@ -1,0 +1,81 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #e9f1ee;
+  color: #17302a;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  padding: 24px 16px;
+}
+
+main { margin: 0 auto; background: #fff; border-radius: 12px; padding: 20px; }
+
+.giris { max-width: 360px; }
+
+.giris form, label { display: flex; flex-direction: column; gap: 6px; }
+
+.giris form { gap: 14px; margin-top: 16px; }
+
+.sohbet { max-width: 640px; display: flex; flex-direction: column; gap: 12px; }
+
+header { display: flex; align-items: center; gap: 12px; }
+
+h1 { font-size: 1.4rem; overflow-wrap: anywhere; }
+
+header h1 { flex: 1; min-width: 0; }
+
+h2 { font-size: 1rem; }
+
+aside ul { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin-top: 6px; }
+
+aside li { background: #dcefe7; padding: 2px 12px; border-radius: 99px; }
+
+.mesajlar {
+  height: 45vh;
+  overflow-y: auto;
+  border: 1px solid #cddcd6;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.mesajlar p {
+  width: fit-content;
+  max-width: 85%;
+  background: #f0f3f2;
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.mesajlar p.benim { background: #d3efe2; margin-left: auto; }
+
+.mesajlar span { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+time { font-size: 0.8rem; color: #5d736c; margin-left: 8px; }
+
+.durum { min-height: 1.5em; font-size: 0.9rem; color: #5d736c; }
+
+.sohbet form { display: flex; gap: 8px; }
+
+input {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #bcd0c8;
+  border-radius: 6px;
+}
+
+.sohbet input { flex: 1; min-width: 0; }
+
+button {
+  font: inherit;
+  cursor: pointer;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #0f766e;
+  color: #fff;
+}
+
+button:disabled { opacity: 0.5; cursor: default; }
+
+.hata { color: #b42318; margin-top: 8px; }
